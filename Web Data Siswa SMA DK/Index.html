@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manajemen Data Mahasiswa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Manajemen Data Siswa SMA Dharma Karya UT</h1>
+
+    <div class="container">
+        <h2>Form Input Mahasiswa</h2>
+        <form id="studentForm">
+            <input type="hidden" id="editIndex">
+
+            <label>Nama:</label>
+            <input type="text" id="nama" required>
+
+            <label>NISN:</label>
+            <input type="text" id="nim" required>
+
+            <label>Jurusan:</label>
+            <input type="text" id="prodi" required>
+
+            <button type="submit" id="submitBtn">Tambah Data</button>
+        </form>
+
+        <h2>Daftar Siswa SMA DK</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>No</th>
+                    <th>Nama</th>
+                    <th>NISN</th>
+                    <th>Jurusan</th>
+                    <th>Aksi</th>
+                </tr>
+            </thead>
+            <tbody id="studentTable"></tbody>
+        </table>
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>
